@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+
+    <!-- Traffic Light System -->
+    <!-- Note: Adjust junction ID and program based on your network -->
+    <!-- Using A1 as the center intersection -->
+    <tlLogic id="A1" type="static" programID="0" offset="0">
+        <!-- Phase definitions: G=green, y=yellow, r=red -->
+        <!-- This is a placeholder - adjust based on your actual intersection -->
+        <phase duration="31" state="GGGgrrrrGGGgrrrr"/>
+        <phase duration="6" state="yyygrrrryyygrrrr"/>
+        <phase duration="31" state="rrrGGGgrrrGGGgrr"/>
+        <phase duration="6" state="rrryyygrrryyygrr"/>
+        <phase duration="31" state="rrrrrrGGGgrrrGGG"/>
+        <phase duration="6" state="rrrrrryyygrrryyy"/>
+        <phase duration="31" state="GGGgrrrrrrrrrrGG"/>
+        <phase duration="6" state="yyygrrrrrrrrrryy"/>
+    </tlLogic>
+
+    <!-- Detectors (for sensor simulation) -->
+    <!-- These can be used to detect vehicles -->
+    <!-- Adjust based on your network lanes -->
+    
+</additional>
+
